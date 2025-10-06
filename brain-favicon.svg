@@ -1,0 +1,31 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="brainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2E8B57;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#228C22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#32CD32;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Brain outline -->
+  <path d="M16 2C12 2 8 4 8 8C8 6 10 4 12 4C14 2 16 2 16 2Z" fill="url(#brainGradient)"/>
+  <path d="M16 2C20 2 24 4 24 8C24 6 22 4 20 4C18 2 16 2 16 2Z" fill="url(#brainGradient)"/>
+  
+  <!-- Main brain shape -->
+  <path d="M6 8C6 6 8 4 12 4C14 4 16 6 16 8C16 10 14 12 12 12C10 12 8 10 6 8Z" fill="url(#brainGradient)"/>
+  <path d="M26 8C26 6 24 4 20 4C18 4 16 6 16 8C16 10 18 12 20 12C22 12 24 10 26 8Z" fill="url(#brainGradient)"/>
+  
+  <!-- Brain hemispheres -->
+  <path d="M8 8C8 10 10 12 12 12C14 12 16 10 16 8C16 6 14 4 12 4C10 4 8 6 8 8Z" fill="url(#brainGradient)"/>
+  <path d="M24 8C24 10 22 12 20 12C18 12 16 10 16 8C16 6 18 4 20 4C22 4 24 6 24 8Z" fill="url(#brainGradient)"/>
+  
+  <!-- Brain stem -->
+  <rect x="14" y="12" width="4" height="6" fill="url(#brainGradient)"/>
+  
+  <!-- Neural connections -->
+  <circle cx="10" cy="8" r="1" fill="#1F5F1F"/>
+  <circle cx="22" cy="8" r="1" fill="#1F5F1F"/>
+  <circle cx="12" cy="10" r="0.8" fill="#1F5F1F"/>
+  <circle cx="20" cy="10" r="0.8" fill="#1F5F1F"/>
+  <circle cx="16" cy="14" r="0.6" fill="#1F5F1F"/>
+</svg>
